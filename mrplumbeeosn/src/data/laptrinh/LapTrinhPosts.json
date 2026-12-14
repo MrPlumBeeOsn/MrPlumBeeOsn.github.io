@@ -1,0 +1,85 @@
+{
+  "posts": [
+    { 
+      "id": "LoTrinhHocFrontEnd",
+      "categoryDisplay": "Lập Trình",
+      "categorySlug": "lap-trinh",
+      "title": "Lộ trình học Frontend",
+      "content": "Tuyệt vời! 😎 Vậy mình cùng bắt đầu với lộ trình học frontend từ CSS lên JavaScript nhé. Mình sẽ chia thành các giai đoạn để bạn dễ theo dõi và thực hành.",
+      "slug": "lap-trinh/lo-trinh-hoc-front-end-la-gi",
+      "date": "2025-09-11"
+    },
+    { 
+      "id": "LoTrinhHocBackEnd",
+      "categoryDisplay": "Lập Trình",
+      "categorySlug": "lap-trinh",
+      "title": "Lộ trình học Backend",
+      "content": "Tuyệt vời! Nếu bạn đã sẵn sàng bước vào thế giới backend, thì mình sẽ giúp bạn vẽ ra một lộ trình học rõ ràng, từ cơ bản đến nâng cao, để bạn có thể xây dựng những hệ thống mạnh mẽ, bảo mật và chuyên nghiệp 💻🔐",
+      "slug": "lap-trinh/lo-trinh-hoc-back-end-la-gi",
+      "date": "2025-09-11"
+    },
+    { 
+      "id": "LapTrinhVien",
+      "categoryDisplay": "Lập Trình",
+      "categorySlug": "lap-trinh",
+      "title": "Lập trình viên",
+      "content": "Lập trình viên là những người sử dụng kiến thức về ngôn ngữ lập trình, thuật toán và cấu trúc dữ liệu để thiết kế, phát triển, thử nghiệm và bảo trì phần mềm máy tính.",
+      "slug": "lap-trinh/lap-trinh-vien-la-gi",
+      "date": "2024-04-27"
+    },
+    { 
+      "id": "BiQuyetHocLapTrinhHieuQua",
+      "categoryDisplay": "Lập Trình",
+      "categorySlug": "lap-trinh",
+      "title": "Bí Quyết Học Lập Trình Hiệu Quả",
+      "content": "Phương Pháp Đa Chiều Đã Được Chứng Minh",
+      "slug": "lap-trinh/bi-quyet-hoc-lap-trinh-hieu-qua",
+      "date": "2025-10-24"
+    },
+    { 
+      "id": "TutorialCourseQuestion",
+      "categoryDisplay": "Lập Trình",
+      "categorySlug": "lap-trinh",
+      "title": "Nên học qua Tutorial, Course hay Question-based?",
+      "content": "1. Tutorial – “Thuốc giảm đau” tức thì. 2. Course – Xây nhà từ móng 3. Question-based & Project-based – Cách nhanh nhất để “pro”",
+      "slug": "lap-trinh/nen-hoc-qua-tutorial-course-hay-question-based",
+      "date": "2025-12-01"
+    },
+    { 
+      "id": "TracNghiemReactJS",
+      "categoryDisplay": "Lập Trình",
+      "categorySlug": "lap-trinh",
+      "title": "Quiz",
+      "content": "Trắc Nghiệm React JS",
+      "slug": "lap-trinh/trac-nghiem-react-js",
+      "date": "2025-12-08"
+    },
+    { 
+      "id": "TracNghiemCSS",
+      "categoryDisplay": "Lập Trình",
+      "categorySlug": "lap-trinh",
+      "title": "Quiz",
+      "content": "Trắc Nghiệm CSS",
+      "slug": "lap-trinh/trac-nghiem-css",
+      "date": "2025-12-15"
+    },
+    { 
+      "id": "TracNghiemHTML",
+      "categoryDisplay": "Lập Trình",
+      "categorySlug": "lap-trinh",
+      "title": "Quiz",
+      "content": "Trắc Nghiệm HTML",
+      "slug": "lap-trinh/trac-nghiem-html",
+      "date": "2025-12-15"
+    },
+    { 
+      "id": "TracNghiemJS",
+      "categoryDisplay": "Lập Trình",
+      "categorySlug": "lap-trinh",
+      "title": "Quiz",
+      "content": "Trắc Nghiệm JavaScript",
+      "slug": "lap-trinh/trac-nghiem-js",
+      "date": "2025-12-16"
+    }
+  ]
+}
