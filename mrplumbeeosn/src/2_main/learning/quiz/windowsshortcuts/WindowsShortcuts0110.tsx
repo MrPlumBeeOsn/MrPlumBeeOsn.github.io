@@ -130,15 +130,15 @@ export default function WindowsShortcuts0110(): React.JSX.Element {
 		},
 		{
 			id: 10,
-			question: "What does pressing Ctrl + Shift + T typically do in a web browser or File Explorer in Windows?",
+			question: "What does pressing Windows + D do in Windows?",
 			options: [
-				"Opens a new Incognito/InPrivate window",
-				"Toggles full-screen mode",
-				"Opens the Downloads panel",
-				"Reopens the last closed tab or window"
+				"Opens the Windows Settings app",
+				"Deletes the selected file permanently",
+				"Duplicates the current window",
+				"Displays or hides the desktop"
 			],
 			correctAnswer: 3,
-			explanation: "Ctrl + Shift + T reopens the most recently closed tab (or window) in major browsers like Edge, Chrome, and Firefox, and can also restore recently closed File Explorer tabs in modern Windows builds."
+			explanation: "Windows + D immediately minimizes all open windows to show the desktop, and pressing it again restores them. Windows + I opens Settings, while Shift + Delete permanently deletes a selected file without sending it to the Recycle Bin."
 		}
 	];
 
