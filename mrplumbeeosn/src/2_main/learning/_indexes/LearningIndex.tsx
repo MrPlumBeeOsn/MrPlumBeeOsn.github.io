@@ -57,6 +57,26 @@ export default function ProgrammingIndex(): React.JSX.Element {
         </details>
 
         {/* =============================
+              Chrome Shortcuts Quiz
+        ============================= */}
+
+        <details className="sub-box-fix-2">
+      
+          <summary id="chrome-shortcuts-quiz"><mark className="highlight-secondary-padding-2-4">Chrome Shortcuts Quiz</mark></summary>
+
+          <ul className="list-border1">
+
+            <li>
+              <div className="li-content">
+                <Link to="/learning/chrome-shortcuts-01-10">Chrome Shortcuts 01-10</Link>
+              </div>
+            </li>
+            
+          </ul>
+
+        </details>
+
+        {/* =============================
             WhatsApp Web Shortcuts Quiz
         ============================= */}
 

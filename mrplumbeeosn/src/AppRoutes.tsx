@@ -94,6 +94,9 @@ import { Routes, Route } from 'react-router-dom';
 	// Windows Shortcuts
 	const WindowsShortcuts0110 = lazy(() => import('@/2_main/learning/quiz/windowsshortcuts/WindowsShortcuts0110'));
 
+	// Chrome Shortcuts
+	const ChromeShortcuts0110 = lazy(() => import('@/2_main/learning/quiz/chromeshortcuts/ChromeShortcuts0110'));
+
 	// WA Shortcuts
 	const WAShortcuts0110 = lazy(() => import('@/2_main/learning/quiz/washortcuts/WAShortcuts0110'));
 
@@ -254,6 +257,9 @@ export default function AppRoutes(): React.JSX.Element {
 
 				{/* Windows Shortcuts Quiz */}
 				<Route path="/learning/windows-shortcuts-01-10" element={<WindowsShortcuts0110 />} />
+
+				{/* Chrome Shortcuts Quiz */}
+				<Route path="/learning/chrome-shortcuts-01-10" element={<ChromeShortcuts0110 />} />
 
 				{/* WA Shortcuts Quiz */}
 				<Route path="/learning/whatsapp-web-shortcuts-01-10" element={<WAShortcuts0110 />} />
