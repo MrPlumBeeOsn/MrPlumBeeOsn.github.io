@@ -17,6 +17,18 @@ Upgraded (Answer B)
 ⠀
 ⠀
 #Grammar
+
+-----------------------------
+⠀
+🟦 Verb Forms
 ⠀
 
+"Yesterday" means it already happened and is finished, so you use the past-tense verb had instead of have, having, or has.
 ⠀
+⠀
+Answer: B V2: had
+⠀
+⠀
+#Grammar
+⠀
+

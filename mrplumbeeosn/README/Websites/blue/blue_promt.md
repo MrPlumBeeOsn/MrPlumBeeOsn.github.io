@@ -12,7 +12,7 @@ DreamAI: Create an illustrative image for the ELI5, aspect ratio 4x5 (1620 x 202
 
 3.  Hình Action
 
-Gemini: Create a realistic image with illustration of the action, 4x5 aspect ratio (1620 x 2025), colors as shown in the image
+Gemini: Create a realistic image with illustration of the action, 4x5 aspect ratio (1620 x 2025), colors as shown in the image. A 21-year-old woman wearing a cozy, long-sleeve dusty seafoam blue-green crew-neck knit sweater, with wavy auburn-red hair loosely tied back in a low ponytail with soft strands framing her face. Real skin, realistic human skin texture, extremely detailed skin and blue eyes, dense natural freckles.
 
 Gemini: Create a realistic image with illustration of the action, 4x5 aspect ratio (1620 x 2025), colors as shown in the image, real skin, realistic human skin texture, extremely detailed skin and blue eyes, dense natural fleckles,  21 year-old woman, no text.
 
