@@ -1,0 +1,1 @@
+"Hãy nhìn kỹ ngoại hình, trang phục, biểu cảm và bối cảnh trong bức ảnh này, sau đó viết một prompt tiếng Anh thật chi tiết để tạo ảnh/video AI giống hệt nhân vật này, rồi lưu bổ sung vào @claudia.md."
