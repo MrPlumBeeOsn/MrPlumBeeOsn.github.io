@@ -37,6 +37,26 @@ export default function ProgrammingIndex(): React.JSX.Element {
       <div className="vocabulary-container">
       
         {/* =============================
+              Notion Shortcuts Quiz
+        ============================= */}
+
+        <details className="sub-box-fix-2">
+      
+          <summary id="notion-shortcuts-quiz"><mark className="highlight-secondary-padding-2-4">Notion Shortcuts Quiz</mark></summary>
+
+          <ul className="list-border1">
+
+            <li>
+              <div className="li-content">
+                <Link to="/learning/notion-shortcuts-01-10">Notion Shortcuts 01-10</Link>
+              </div>
+            </li>
+            
+          </ul>
+
+        </details>
+
+        {/* =============================
               Windows Shortcuts Quiz
         ============================= */}
 

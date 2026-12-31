@@ -91,6 +91,9 @@ import { Routes, Route } from 'react-router-dom';
 	const MicroLearning = lazy(() => import('@/2_main/learning/MicroLearning'));
 	const ToxicDigitalHabitsToQuit = lazy(() => import('@/2_main/learning/ToxicDigitalHabitsToQuit'));
 
+	// Notion Shortcuts
+	const NotionShortcuts0110 = lazy(() => import('@/2_main/learning/quiz/notionshortcuts/NotionShortcuts0110'));
+
 	// Windows Shortcuts
 	const WindowsShortcuts0110 = lazy(() => import('@/2_main/learning/quiz/windowsshortcuts/WindowsShortcuts0110'));
 
@@ -255,6 +258,9 @@ export default function AppRoutes(): React.JSX.Element {
 				<Route path="/learning/what-is-micro-learning?" element={<MicroLearning />} />
 				<Route path="/learning/toxic-digital-habits-to-quit" element={<ToxicDigitalHabitsToQuit />} />
 
+				{/* Notion Shortcuts Quiz */}
+				<Route path="/learning/notion-shortcuts-01-10" element={<NotionShortcuts0110 />} />
+				
 				{/* Windows Shortcuts Quiz */}
 				<Route path="/learning/windows-shortcuts-01-10" element={<WindowsShortcuts0110 />} />
 

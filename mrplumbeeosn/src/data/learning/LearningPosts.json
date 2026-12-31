@@ -71,6 +71,15 @@
       "content": "Chrome Shortcuts 01-10",
       "slug": "learning/chrome-shortcuts-01-10",
       "date": "2026-12-17"
+    },
+    { 
+      "id": "NotionShortcuts0110",
+      "categoryDisplay": "Learning",
+      "categorySlug": "learning",
+      "title": "Notion Shortcuts 01-10",
+      "content": "Notion Shortcuts 01-10",
+      "slug": "learning/notion-shortcuts-01-10",
+      "date": "2026-12-31"
     }
   ]
 }
