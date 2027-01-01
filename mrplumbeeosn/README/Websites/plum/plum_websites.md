@@ -35,3 +35,8 @@ URL: https://photos.google.com/albums
 # Google Flow
 
 URL: https://flow.google.com/
+
+
+# Shopee Lodge
+
+URL: https://shopee.vn/search?keyword=lodge
